@@ -351,6 +351,10 @@ A Large-scale Dataset for Instance Segmentation in Aerial Images
 * https://github.com/TianwenZhang0825/Official-SSDD
 * [Rotation-RetinaNet-PyTorch](https://github.com/HsLOL/Rotation-RetinaNet-PyTorch)
 
+## S1 Single Ship Downstream
+2,010 Sentinel-1 GRD VV/VH GeoTIFF chips, each containing one verified ship, from 13 US port areas. The metadata include bounding boxes and AIS-derived vessel attributes.
+* [Dataset on Hugging Face](https://huggingface.co/datasets/embed2scale/S1-single-ship-downstream)
+
 ## High-Resolution SAR Rotation Ship Detection Dataset (SRSDD)
 * [Github](https://github.com/HeuristicLU/SRSDD-V1.0)
 * [A Lightweight Model for Ship Detection and Recognition in Complex-Scene SAR Images](https://www.mdpi.com/2072-4292/14/23/6053)
@@ -443,6 +447,10 @@ RGB GeoTIFF at spatial resolution of 0.3 m. Data covering Austin, Chicago, Kitsa
 ## BONAI - building footprint dataset
 BONAI (Buildings in Off-Nadir Aerial Images) is a dataset for building footprint extraction (BFE) in off-nadir aerial images
 * https://github.com/jwwangchn/BONAI
+
+## PHDataset: PhiSat-2 building heights
+9,475 paired seven-band PhiSat-2 and building-height GeoTIFF patches on a 4.75 m grid across 26 cities, with city-disjoint train, validation and test splits.
+* [Dataset on Hugging Face](https://huggingface.co/datasets/Yanjiao-WHU/PHDataset)
 
 ## LEVIR-CD building change detection dataset
 * https://justchenhao.github.io/LEVIR/
