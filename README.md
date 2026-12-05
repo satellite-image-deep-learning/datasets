@@ -350,6 +350,7 @@ A Large-scale Dataset for Instance Segmentation in Aerial Images
 ## SAR Ship Detection Dataset (SSDD)
 * https://github.com/TianwenZhang0825/Official-SSDD
 * [Rotation-RetinaNet-PyTorch](https://github.com/HsLOL/Rotation-RetinaNet-PyTorch)
+* [SSDD on Hugging Face](https://huggingface.co/datasets/dronefreak/SSDD) -> Third-party packaging of the existing SAR Ship Detection Dataset with YOLO labels and a validation split carved out of the original training set; the official test split is unchanged.
 
 ## S1 Single Ship Downstream
 2,010 Sentinel-1 GRD VV/VH GeoTIFF chips, each containing one verified ship, from 13 US port areas. The metadata include bounding boxes and AIS-derived vessel attributes.
@@ -451,6 +452,9 @@ BONAI (Buildings in Off-Nadir Aerial Images) is a dataset for building footprint
 ## PHDataset: PhiSat-2 building heights
 9,475 paired seven-band PhiSat-2 and building-height GeoTIFF patches on a 4.75 m grid across 26 cities, with city-disjoint train, validation and test splits.
 * [Dataset on Hugging Face](https://huggingface.co/datasets/Yanjiao-WHU/PHDataset)
+
+## ORBITaL-Net building extraction dataset
+* [ORBITaL-Net](https://plus.figshare.com/articles/dataset/ORBITaL-Net_Training_Library_for_Building_Extraction/25282225/3) -> High-resolution imagery and building outline labels from 72 countries for training building extraction models. Paper: ORBITaL-Net: A labeled training library for large-scale building feature extraction.
 
 ## LEVIR-CD building change detection dataset
 * https://justchenhao.github.io/LEVIR/
