@@ -29,6 +29,7 @@
 * [Registry of Open Data on AWS](https://registry.opendata.aws)
 * [Microsoft Planetary Computer data catalog](https://planetarycomputer.microsoft.com/catalog)
 * [Google Earth Engine Data Catalog](https://developers.google.com/earth-engine/datasets)
+* [FAIR-EO Hub](https://eodata.bvlabs.ai/ai4eo) -> Searchable catalogue of AI-ready Earth observation datasets for scene classification, semantic segmentation, object detection and change detection, with DCAT/schema.org metadata, download links as well as models and benchmark results
 
 ## Sentinel
 As part of the [EU Copernicus program](https://en.wikipedia.org/wiki/Copernicus_Programme), multiple Sentinel satellites are capturing imagery -> see [wikipedia](https://en.wikipedia.org/wiki/Copernicus_Programme#Sentinel_missions)
