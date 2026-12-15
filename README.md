@@ -12,6 +12,10 @@
 
 **How to use this repository:** if you know exactly what you are looking for (e.g. you have the paper name) you can `Control+F` to search for it in this page (or search in the raw markdown).
 
+[**Dataset accessibility**](ACCESSIBILITY.md) · 🟢 Open download · 🟡 Extra steps or file sharing · 🔴 Restricted or unavailable
+
+This pilot covers 25 datasets. Colours describe access to the data. See the [assessment records](ACCESSIBILITY.csv) for download routes, checks and reuse terms. Unmarked entries are unrated.
+
 # Lists of datasets
 <!-- markdown-link-check-disable -->
 * [Earth Observation Database](https://eod-grss-ieee.com/)
@@ -39,9 +43,9 @@ As part of the [EU Copernicus program](https://en.wikipedia.org/wiki/Copernicus_
 * [Sentinel-1 for Science Amazonas](https://sen4ama.gisat.cz/) -> forest lost time series dataset
 * [CYCleSS](https://www.nature.com/articles/s41597-025-06528-x) -> A comprehensive UK crop yield dataset incorporating satellite, weather, and soil type informations
 * [DeepOWT](https://zenodo.org/records/18735421) -> dataset of offshore wind energy infrastructure locations and their temporal deployment dynamics on a global scale.
-* [Sentinel-1 SAR Oil Spill Image Dataset, Part I](https://zenodo.org/records/8346860) -> training and validation data for oil-spill detection and segmentation, comprising 2048×2048×2 Sentinel-1 Sigma0 images in decibels and 2048×2048 ground-truth masks in TIFF format
-* [OPD v1.0.1](https://zenodo.org/records/19606423) -> Sentinel-1-derived Offshore Platform Dataset providing geospatial locations, lifespans, and spatial attributes of offshore oil and gas platforms
-* [OpenSARShip Ship Detection Dataset (OSSDD)](https://huggingface.co/datasets/sylviaHoch/OpenSARShip-Ship-Detection-Dataset) -> 15,197 Sentinel-1 GRD amplitude patches in VV and VH polarization with binary ship masks and axis-aligned and rotated bounding boxes for 55,759 ships. Paper: OSSDD - a New Open Dataset for Sentinel-1 Ship Detection
+* 🟢 [Sentinel-1 SAR Oil Spill Image Dataset, Part I](https://zenodo.org/records/8346860) -> training and validation data for oil-spill detection and segmentation, comprising 2048×2048×2 Sentinel-1 Sigma0 images in decibels and 2048×2048 ground-truth masks in TIFF format
+* 🟢 [OPD v1.0.1](https://zenodo.org/records/19606423) -> Sentinel-1-derived Offshore Platform Dataset providing geospatial locations, lifespans, and spatial attributes of offshore oil and gas platforms
+* 🟢 [OpenSARShip Ship Detection Dataset (OSSDD)](https://huggingface.co/datasets/sylviaHoch/OpenSARShip-Ship-Detection-Dataset) -> 15,197 Sentinel-1 GRD amplitude patches in VV and VH polarization with binary ship masks and axis-aligned and rotated bounding boxes for 55,759 ships. Paper: OSSDD - a New Open Dataset for Sentinel-1 Ship Detection
 
 ### Sentinel-2 (Optical)
 * [Sentinel-2 Cloud-Optimized GeoTIFFs](https://registry.opendata.aws/sentinel-2-l2a-cogs/) and [Sentinel-2 L2A 120m Mosaic](https://registry.opendata.aws/sentinel-s2-l2a-mosaic-120/)
@@ -69,7 +73,7 @@ As part of the [EU Copernicus program](https://en.wikipedia.org/wiki/Copernicus_
 * [S2GLC](https://s2glc.cbk.waw.pl/) -> High resolution Land Cover Map of Europe
 * [Generating Imperviousness Maps from Multispectral Sentinel-2 Satellite Imagery](https://zenodo.org/record/7058860#.ZDrAeuzMLdo)
 * [Sentinel-2 Water Edges Dataset (SWED)](https://openmldata.ukho.gov.uk/)
-* [Sentinel2 Munich480](https://www.kaggle.com/datasets/artelabsuper/sentinel2-munich480) -> dataset for crop mapping by exploiting the time series of Sentinel-2 satellite
+* 🟢 [Sentinel2 Munich480](https://www.kaggle.com/datasets/artelabsuper/sentinel2-munich480) -> dataset for crop mapping by exploiting the time series of Sentinel-2 satellite
 * [Meadows vs Orchards](https://www.kaggle.com/datasets/baptistel/meadows-vs-orchards) -> a pixel time series dataset
 * [Sentinel-2 Image Time Series for Crop Mapping](https://www.kaggle.com/datasets/ignazio/sentinel2-crop-mapping) -> data for the Lombardy region in Italy
 * [Deforestation in Ukraine from Sentinel2 data](https://www.kaggle.com/datasets/isaienkov/deforestation-in-ukraine)
@@ -80,11 +84,11 @@ As part of the [EU Copernicus program](https://en.wikipedia.org/wiki/Copernicus_
 * [sen12mscr](https://patricktum.github.io/cloud_removal/sen12mscr/) -> Multimodal Cloud Removal
 * [Greenearthnet](https://github.com/vitusbenson/greenearthnet/tree/main) -> dataset specifically designed for high-resolution vegetation forecasting
 * [Floating-Marine-Debris-Data](https://github.com/miguelmendesduarte/Floating-Marine-Debris-Data) -> floating marine debris, with annotations for six debris classes, including plastic, driftwood, seaweed, pumice, sea snot, and sea foam.
-* [Sen2Fire](https://zenodo.org/records/10881058) -> A Challenging Benchmark Dataset for Wildfire Detection using Sentinel Data
+* 🟢 [Sen2Fire](https://zenodo.org/records/10881058) -> A Challenging Benchmark Dataset for Wildfire Detection using Sentinel Data
 * [L1BSR](https://zenodo.org/records/7826696) -> 3740 pairs of overlapping image crops extracted from two L1B products
 * [GloSoFarID](https://github.com/yzyly1992/GloSoFarID) -> Global multispectral dataset for Solar Farm IDentification
 * [MARIDA](https://marine-debris.github.io/index.html) -> Marine Debris detection from Sentinel-2
-* [MADOS](https://github.com/gkakogeorgiou/mados) -> Marine Debris and Oil Spill from Sentinel-2
+* 🟢 [MADOS](https://github.com/gkakogeorgiou/mados) -> Marine Debris and Oil Spill from Sentinel-2
 * [Sentinel-2 dataset for ship detection and characterization](https://zenodo.org/records/10418786) -> RGB
 * [S2-SHIPS](https://github.com/alina2204/contrastive_SSL_ship_detection) -> all 12 channels
 * [ChatEarthNet](https://github.com/zhu-xlab/ChatEarthNet) -> A Global-Scale Image-Text Dataset Empowering Vision-Language Geo-Foundation Models, utilizes Sentinel-2 data with captions generated by ChatGPT
@@ -95,7 +99,7 @@ As part of the [EU Copernicus program](https://en.wikipedia.org/wiki/Copernicus_
 * [MagicBathyNet](https://www.magicbathy.eu/magicbathynet.html) -> a new multimodal benchmark dataset made up of image patches of Sentinel-2, SPOT-6 and aerial imagery, bathymetry in raster format and seabed classes annotations
 * [MuS2: A Benchmark for Sentinel-2 Multi-Image Super-Resolution](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2F1JMRAT)
 * [Sen4Map](https://datapub.fz-juelich.de/sen4map/) -> Sentinel-2 time series images, covering over 335,125 geo-tagged locations across the European Union. These geo-tagged locations are associated with detailed landcover and land-use information
-* [CloudSEN12Plus](https://huggingface.co/datasets/isp-uv-es/CloudSEN12Plus) -> the largest cloud detection dataset to date for Sentinel-2
+* 🟢 [CloudSEN12Plus](https://huggingface.co/datasets/isp-uv-es/CloudSEN12Plus) -> the largest cloud detection dataset to date for Sentinel-2
 * [mayrajeo S2 ship detection](https://github.com/mayrajeo/ship-detection) -> labels for Detecting marine vessels from Sentinel-2 imagery with YOLOv8
 * [Fields of The World](https://fieldsofthe.world/) -> instance segmentation of agricultural field boundaries
 * [ai4boundaries](https://github.com/waldnerf/ai4boundaries) -> field boundaries with Sentinel-2 and aerial photography
@@ -282,7 +286,7 @@ Land use classification dataset with 21 classes and 100 RGB TIFF images for each
 
 ## EuroSAT
 Land use classification dataset of Sentinel-2 satellite images covering 13 spectral bands and consisting of 10 classes with 27000 labeled and geo-referenced samples. Available in RGB and 13 band versions
-* [EuroSAT: Land Use and Land Cover Classification with Sentinel-2](https://github.com/phelber/EuroSAT) -> publication where a CNN achieves a classification accuracy 98.57%
+* 🟢 [EuroSAT: Land Use and Land Cover Classification with Sentinel-2](https://github.com/phelber/EuroSAT) -> publication where a CNN achieves a classification accuracy 98.57%
 * Repos using fastai [here](https://github.com/shakasom/Deep-Learning-for-Satellite-Imagery) and [here](https://www.luigiselmi.eu/eo/lulc-classification-deeplearning.html)
 * [evolved_channel_selection](http://matpalm.com/blog/evolved_channel_selection/) -> explores the trade off between mixed resolutions and whether to use a channel at all, with [repo](https://github.com/matpalm/evolved_channel_selection)
 * RGB version available as [dataset in pytorch](https://pytorch.org/vision/stable/generated/torchvision.datasets.EuroSAT.html#torchvision.datasets.EuroSAT) with the 13 band version [in torchgeo](https://torchgeo.readthedocs.io/en/latest/api/datasets.html#eurosat). Checkout the tutorial on [data augmentation with this dataset](https://torchgeo.readthedocs.io/en/latest/tutorials/transforms.html)
@@ -418,7 +422,7 @@ The mean size of objects in AI-TOD is about 12.8 pixels, which is much smaller t
 * [ORFENet](https://github.com/dyl96/ORFENet) -> Tiny Object Detection in Remote Sensing Images Based on Object Reconstruction and Multiple Receptive Field Adaptive Feature Enhancement. Uses LEVIR-ship & AI-TOD-v2
 
 ## RarePlanes
-* [RarePlanes](https://registry.opendata.aws/rareplanes/) -> incorporates both real and synthetically generated satellite imagery including aircraft. Read the [arxiv paper](https://arxiv.org/abs/2006.02963) and checkout [this repo](https://github.com/jdc08161063/RarePlanes). Note the dataset is available through the AWS Open-Data Program for free download
+* 🟢 [RarePlanes](https://registry.opendata.aws/rareplanes/) -> incorporates both real and synthetically generated satellite imagery including aircraft. Read the [arxiv paper](https://arxiv.org/abs/2006.02963) and checkout [this repo](https://github.com/jdc08161063/RarePlanes). Note the dataset is available through the AWS Open-Data Program for free download
 * [Understanding the RarePlanes Dataset and Building an Aircraft Detection Model](https://encord.com/blog/rareplane-dataset-aircraft-detection-model/) -> blog post
 * Read [this article from NVIDIA](https://developer.nvidia.com/blog/preparing-models-for-object-detection-with-real-and-synthetic-data-and-tao-toolkit/) which discusses fine tuning a model pre-trained on synthetic data (Rareplanes) with 10% real data, then pruning the model to reduce its size, before quantizing the model to improve inference speed
 * [yoltv4](https://github.com/avanetten/yoltv4) includes examples on the [RarePlanes dataset](https://registry.opendata.aws/rareplanes/)
@@ -454,7 +458,7 @@ BONAI (Buildings in Off-Nadir Aerial Images) is a dataset for building footprint
 * [Dataset on Hugging Face](https://huggingface.co/datasets/Yanjiao-WHU/PHDataset)
 
 ## ORBITaL-Net building extraction dataset
-* [ORBITaL-Net](https://plus.figshare.com/articles/dataset/ORBITaL-Net_Training_Library_for_Building_Extraction/25282225/3) -> High-resolution imagery and building outline labels from 72 countries for training building extraction models. Paper: ORBITaL-Net: A labeled training library for large-scale building feature extraction.
+* 🟢 [ORBITaL-Net](https://plus.figshare.com/articles/dataset/ORBITaL-Net_Training_Library_for_Building_Extraction/25282225/3) -> High-resolution imagery and building outline labels from 72 countries for training building extraction models. Paper: ORBITaL-Net: A labeled training library for large-scale building feature extraction.
 
 ## LEVIR-CD building change detection dataset
 * https://justchenhao.github.io/LEVIR/
@@ -590,7 +594,7 @@ Since there is a whole community around GEE I will not reproduce it here but lis
 ## Image captioning datasets
 * [RSICD](https://github.com/201528014227051/RSICD_optimal) -> 10921 images with five sentences descriptions per image. Used in  [Fine tuning CLIP with Remote Sensing (Satellite) images and captions](https://huggingface.co/blog/fine-tune-clip-rsicd), models at [this repo](https://github.com/arampacha/CLIP-rsicd)
 * [RSICC](https://github.com/Chen-Yang-Liu/RSICC) -> the Remote Sensing Image Change Captioning dataset contains 10077 pairs of bi-temporal remote sensing images and 50385 sentences describing the differences between images. Uses LEVIR-CD imagery
-* [RSRCC](https://huggingface.co/datasets/google/RSRCC) -> Remote Sensing Remote Change Captioning dataset of paired before/after satellite images with natural language descriptions of semantic changes such as new construction, demolition, road changes, vegetation changes, and residential development
+* 🟢 [RSRCC](https://huggingface.co/datasets/google/RSRCC) -> Remote Sensing Remote Change Captioning dataset of paired before/after satellite images with natural language descriptions of semantic changes such as new construction, demolition, road changes, vegetation changes, and residential development
 * [ChatEarthNet](https://github.com/zhu-xlab/ChatEarthNet) -> A Global-Scale Image-Text Dataset Empowering Vision-Language Geo-Foundation Models, utilizes Sentinel-2 data with captions generated by ChatGPT
 
 ## Weather Datasets
@@ -612,12 +616,12 @@ Since there is a whole community around GEE I will not reproduce it here but lis
 ## Forest datasets
 * [OpenForest](https://github.com/RolnickLab/OpenForest) -> A catalogue of open access forest datasets
 * [awesome-forests](https://github.com/blutjens/awesome-forests) -> A curated list of ground-truth forest datasets for the machine learning and forestry community
-* [ReforesTree](https://github.com/gyrrei/ReforesTree) -> A dataset for estimating tropical forest biomass based on drone and field data
+* 🟢 [ReforesTree](https://github.com/gyrrei/ReforesTree) -> A dataset for estimating tropical forest biomass based on drone and field data
 * [yosemite-tree-dataset](https://github.com/nightonion/yosemite-tree-dataset) -> a benchmark dataset for tree counting from aerial images
 * [Amazon Rainforest dataset for semantic segmentation](https://zenodo.org/record/3233081#.Y6LPLOzP1hE) -> Sentinel 2 images. Used in the paper 'An attention-based U-Net for detecting deforestation within satellite sensor imagery'
 * [Amazon and Atlantic Forest image datasets for semantic segmentation](https://zenodo.org/record/4498086#.Y6LPLuzP1hE) -> Sentinel 2 images. Used in paper 'An attention-based U-Net for detecting deforestation within satellite sensor imagery'
 * [TreeSatAI](https://zenodo.org/records/6780578) -> Sentinel-1, Sentinel-2
-* [PureForest](https://huggingface.co/datasets/IGNF/PureForest) -> VHR RGB + Near-Infrared & lidar, each patch represents a monospecific forest
+* 🟢 [PureForest](https://huggingface.co/datasets/IGNF/PureForest) -> VHR RGB + Near-Infrared & lidar, each patch represents a monospecific forest
 
 ## Geospatial datasets
 * [Resource Watch](https://resourcewatch.org/data/explore) provides a wide range of geospatial datasets and a UI to visualise them
@@ -625,7 +629,7 @@ Since there is a whole community around GEE I will not reproduce it here but lis
 ## Time series & change detection datasets
 * [BreizhCrops](https://github.com/dl4sits/BreizhCrops) -> A Time Series Dataset for Crop Type Mapping
 * The SeCo dataset contains image patches from Sentinel-2 tiles captured at different timestamps at each geographical location. [Download SeCo here](https://github.com/ElementAI/seasonal-contrast)
-* [SYSU-CD](https://github.com/liumency/SYSU-CD) -> The dataset contains 20000 pairs of 0.5-m aerial images of size 256×256 taken between the years 2007 and 2014 in Hong Kong
+* 🟡 [SYSU-CD](https://github.com/liumency/SYSU-CD) -> The dataset contains 20000 pairs of 0.5-m aerial images of size 256×256 taken between the years 2007 and 2014 in Hong Kong · *Baidu download requires the published code.*
 
 ### DEM (digital elevation maps)
 * Shuttle Radar Topography Mission, search online at usgs.gov
@@ -676,12 +680,12 @@ Since there is a whole community around GEE I will not reproduce it here but lis
 * [APKLOT](https://github.com/langheran/APKLOT) -> A dataset for aerial parking block segmentation
 * [SAR-ACD](https://github.com/AICyberTeam/SAR-ACD) -> SAR-ACD consists of 4322 aircraft clips with 6 civil aircraft categories and 14 other aircraft categories
 * [SODA](https://shaunyuan22.github.io/SODA/) -> A large-scale Small Object Detection dataset. SODA-A comprises 2510 high-resolution images of aerial scenes, which has 800203 instances annotated with oriented rectangle box annotations over 9 classes.
-* [urban-tree-detection-data](https://github.com/jonathanventura/urban-tree-detection-data) -> Dataset for training and evaluating tree detectors in urban environments with aerial imagery
+* 🟢 [urban-tree-detection-data](https://github.com/jonathanventura/urban-tree-detection-data) -> Dataset for training and evaluating tree detectors in urban environments with aerial imagery
 * [Satellite imagery datasets containing ships](https://github.com/NaLiu613/Satellite-Imagery-Datasets-Containing-Ships) -> A list of radar and optical satellite datasets for ship detection, classification, semantic segmentation and instance segmentation tasks
 * [Roofline-Extraction](https://github.com/loosgagnet/Roofline-Extraction) -> dataset for paper 'Knowledge-Based 3D Building Reconstruction (3DBR) Using Single Aerial Images and Convolutional Neural Networks (CNNs)'
 * [Building-detection-and-roof-type-recognition](https://github.com/loosgagnet/Building-detection-and-roof-type-recognition) -> datasets for the paper 'A CNN-Based Approach for Automatic Building Detection and Recognition of Roof Types Using a Single Aerial Image'
 * [OnlyPlanes](https://github.com/naivelogic/OnlyPlanes) -> Synthetic dataset and pretrained models for Detectron2
-* [SV248S](https://github.com/xdai-dlgvv/SV248S) -> Single Object Tracking Dataset, tracking Vehicle, Large-Vehicle, Ship and Airplane
+* 🔴 [SV248S](https://github.com/xdai-dlgvv/SV248S) -> Single Object Tracking Dataset, tracking Vehicle, Large-Vehicle, Ship and Airplane · *Email the authors for a private download link.*
 * [NWPU-MOC](https://github.com/lyongo/NWPU-MOC) -> A Benchmark for Fine-grained Multi-category Object Counting in Aerial Images
 * [Vehicle Perception from Satellite](https://arxiv.org/abs/2402.00703) -> a large-scale benchmark for traffic monitoring from satellite
 * [SARDet-100K](https://github.com/zcablii/SARDet_100K) -> Large-Scale Synthetic Aperture Radar (SAR) Object Detection
@@ -693,8 +697,8 @@ Since there is a whole community around GEE I will not reproduce it here but lis
 
 ### Land Use & Land Cover
 * [land-use-land-cover-datasets](https://github.com/r-wenger/land-use-land-cover-datasets)
-* [RSD46-WHU](https://github.com/RSIA-LIESMARS-WHU/RSD46-WHU) -> 46 scene classes for image classification, free for education, research and commercial use
-* [RSSCN7](https://github.com/palewithout/RSSCN7) -> Dataset of the article "Deep Learning Based Feature Selection for Remote Sensing Scene Classification"
+* 🟡 [RSD46-WHU](https://github.com/RSIA-LIESMARS-WHU/RSD46-WHU) -> 46 scene classes for image classification, free for education, research and commercial use · *Download hosted on Baidu.*
+* 🟢 [RSSCN7](https://github.com/palewithout/RSSCN7) -> Dataset of the article "Deep Learning Based Feature Selection for Remote Sensing Scene Classification"
 * [geonrw](https://ieee-dataport.org/open-access/geonrw) -> orthorectified aerial photographs, LiDAR derived digital elevation models and segmentation maps with 10 classes. With [repo](https://github.com/gbaier/geonrw)
 * [Attribute-Cooperated-Classification-Datasets](https://github.com/CrazyStoneonRoad/Attribute-Cooperated-Classification-Datasets) -> Three datasets based on AID, UCM, and Sydney. For each image, there is a label of scene classification and a label vector of attribute items.
 * [open_earth_map](https://github.com/bao18/open_earth_map) -> a benchmark dataset for global high-resolution land cover mapping
@@ -710,7 +714,7 @@ Since there is a whole community around GEE I will not reproduce it here but lis
 * [Tokyo Land Use Land Cover Dataset](https://github.com/Tusaifei/Tokyo_dataset) ->  0.5-m resolution images, two kinds of 10-m resolution LCPs, and two kinds of 30-m resolution LCPs
 
 ### Change Detection
-* [S2Looking](https://github.com/S2Looking/Dataset) -> A Satellite Side-Looking Dataset for Building Change Detection, [paper](https://arxiv.org/abs/2107.09244)
+* 🟡 [S2Looking](https://github.com/S2Looking/Dataset) -> A Satellite Side-Looking Dataset for Building Change Detection, [paper](https://arxiv.org/abs/2107.09244) · *Google Drive or password-protected Baidu download.*
 * [Haiming-Z/MtS-WH-reference-map](https://github.com/Haiming-Z/MtS-WH-reference-map) -> a reference map for change detection based on MtS-WH
 * [MtS-WH-Dataset](https://github.com/rulixiang/MtS-WH-Dataset) -> Multi-temporal Scene WuHan (MtS-WH) Dataset
 * [SZTAKI](http://web.eee.sztaki.hu/remotesensing/airchange_benchmark.html) -> A Ground truth collection for change detection in optical aerial images taken with several years time differences
@@ -718,7 +722,7 @@ Since there is a whole community around GEE I will not reproduce it here but lis
 * [Road-Change-Detection-Dataset](https://github.com/fightingMinty/Road-Change-Detection-Dataset)
 * [3DCD](https://sites.google.com/uniroma1.it/3dchangedetection/home-page) -> infer 3D CD maps using only remote sensing optical bitemporal images as input without the need of Digital Elevation Models (DEMs)
 * [TUE-CD](https://github.com/RSMagneto/MSI-Net) -> A change detection detection for building damage estimation after earthquake
-* [Hi-UCD](https://github.com/Daisy-7/Hi-UCD-S) -> ultra-High Urban Change Detection for urban semantic change detection
+* 🟡 [Hi-UCD](https://github.com/Daisy-7/Hi-UCD-S) -> ultra-High Urban Change Detection for urban semantic change detection · *Baidu code or download form required.*
 * [LEVIR-CC-Dataset](https://github.com/Chen-Yang-Liu/LEVIR-CC-Dataset) -> A Large Dataset for Remote Sensing Image Change Captioning
 * [GDCLD](https://zenodo.org/records/13612636) -> A globally distributed dataset of coseismic landslide mapping via multi-source high-resolution remote sensing images
 * [BANet change dataset - RS image to cadastral map](https://github.com/lqycrystal/BANet)
@@ -727,11 +731,11 @@ Since there is a whole community around GEE I will not reproduce it here but lis
 * [TERRA-CD](https://github.com/omkarsoak/TERRA-CD) -> Temporal Remote-sensing Repository for Analyzing Change Detection: 5,221 paired Sentinel-2 images from 232 cities across the USA and Europe with 4-class land cover, 3-class vegetation change, and 13-class semantic change masks for multi-class and semantic change detection
 
 ### SAR-Specific Datasets
-* [HRSID](https://github.com/chaozhong2010/HRSID) -> high resolution sar images dataset for ship detection, semantic segmentation, and instance segmentation tasks
+* 🟡 [HRSID](https://github.com/chaozhong2010/HRSID) -> high resolution sar images dataset for ship detection, semantic segmentation, and instance segmentation tasks · *Google Drive or password-protected Baidu download.*
 * [LS-SSDD-v1.0-OPEN](https://github.com/TianwenZhang0825/LS-SSDD-v1.0-OPEN) -> Large-Scale SAR Ship Detection Dataset
 * [WHU-SEN-City](https://github.com/whu-csl/WHU-SEN-City) -> A paired SAR-to-optical image translation dataset which covers 34 big cities of China
 * [SAR_vehicle_detection_dataset](https://github.com/whu-csl/SAR_vehicle_detection_dataset) -> 104 SAR images for vehicle detection, collected from Sandia MiniSAR/FARAD SAR images and MSTAR images
-* [AIR-PolSAR-Seg](https://github.com/AICyberTeam/AIR-PolSAR-Seg) -> a challenging PolSAR terrain segmentation dataset
+* 🟡 [AIR-PolSAR-Seg](https://github.com/AICyberTeam/AIR-PolSAR-Seg) -> a challenging PolSAR terrain segmentation dataset · *Google Drive or password-protected Baidu download.*
 * [QXS-SAROPT](https://github.com/yaoxu008/QXS-SAROPT) -> Optical and SAR pairing dataset from the [paper](https://arxiv.org/abs/2103.08259): The QXS-SAROPT Dataset for Deep Learning in SAR-Optical Data Fusion
 * [SynthWakeSAR](https://data.bris.ac.uk/data/dataset/30kvuvmatwzij2mz1573zqumfx) -> A Synthetic SAR Dataset for Deep Learning Classification of Ships at Sea, with [paper](https://www.mdpi.com/2072-4292/14/16/3999)
 * [SAR2Opt-Heterogeneous-Dataset](https://github.com/MarsZhaoYT/SAR2Opt-Heterogeneous-Dataset) -> SAR-optical images to be used as a benchmark in change detection and image transaltion on remote sensing images
@@ -745,7 +749,7 @@ Since there is a whole community around GEE I will not reproduce it here but lis
 * [ABCDdataset](https://github.com/gistairc/ABCDdataset) -> damage detection dataset to identify whether buildings have been washed-away by tsunami
 * [Thermal power plans dataset](https://github.com/wenxinYin/AIR-TPPDD)
 * [SolarDK](https://arxiv.org/abs/2212.01260) -> A high-resolution urban solar panel image classification and localization dataset
-* [BDAPPV — Aerial Images of Rooftop Photovoltaic Installations](https://huggingface.co/datasets/gabrielkasmi/bdappv) -> aerial images of rooftop PV installations in France and Belgium, with segmentation masks and installation metadata. Includes imagery from Google and IGN, supporting segmentation and classification benchmarks as well as distribution-shift evaluation across imagery sources
+* 🟢 [BDAPPV — Aerial Images of Rooftop Photovoltaic Installations](https://huggingface.co/datasets/gabrielkasmi/bdappv) -> aerial images of rooftop PV installations in France and Belgium, with segmentation masks and installation metadata. Includes imagery from Google and IGN, supporting segmentation and classification benchmarks as well as distribution-shift evaluation across imagery sources
 * [Oil and Gas Infrastructure Mapping (OGIM) database](https://zenodo.org/record/7922117) -> includes locations and facility attributes of oil and gas infrastructure types that are important sources of methane emissions
 * [Overhead Wind Turbine Dataset - NAIP](https://zenodo.org/records/7385227#.Y419qezMLdr)
 * [CAFOSat](https://github.com/oishee-hoque/CAFOSat) -> a large-scale, high-resolution dataset designed to support infrastructure-aware mapping of Concentrated Animal Feeding Operations (CAFOs) across the United States, using NAIP imagery
@@ -781,7 +785,7 @@ Since there is a whole community around GEE I will not reproduce it here but lis
 * [AeroRIT](https://github.com/aneesh3108/AeroRIT) -> A New Scene for Hyperspectral Image Analysis
 * [Data-CSHSI](https://github.com/YuxiangZhang-BIT/Data-CSHSI) -> Open source datasets for Cross-Scene Hyperspectral Image Classification, includes Houston, Pavia & HyRank datasets
 * [HySpecNet-11k](https://hyspecnet.rsim.berlin/) -> a large-scale hyperspectral benchmark dataset
-* [STARCOP dataset: Semantic Segmentation of Methane Plumes with Hyperspectral Machine Learning Models](https://zenodo.org/records/7863343)
+* 🟢 [STARCOP dataset: Semantic Segmentation of Methane Plumes with Hyperspectral Machine Learning Models](https://zenodo.org/records/7863343)
 * [Toulouse Hyperspectral Data Set](https://www.toulouse-hyperspectral-data-set.com/)
 * [Toulouse Hyperspectral Data Set](https://github.com/Romain3Ch216/TlseHypDataSet)
 * [Multi-modality-image-matching](https://github.com/StaRainJ/Multi-modality-image-matching-database-metrics-methods) -> image matching dataset including several remote sensing modalities
@@ -795,7 +799,7 @@ Since there is a whole community around GEE I will not reproduce it here but lis
 * [SSL4EO-S12](https://github.com/zhu-xlab/SSL4EO-S12) -> a large-scale dataset for self-supervised learning in Earth observation
 * [AIR-CD](https://github.com/AICyberTeam/AIR-CD) -> a challenging cloud detection data set called AIR-CD, with higher spatial resolution and more representative landcover types
 * [HRC_WHU](https://github.com/dr-lizhiwei/HRC_WHU) -> High-Resolution Cloud Detection Dataset comprising 150 RGB images and a resolution varying from 0.5 to 15 m in different global regions
-* [University1652-Baseline](https://github.com/layumi/University1652-Baseline) -> A Multi-view Multi-source Benchmark for Drone-based Geo-localization
+* 🔴 [University1652-Baseline](https://github.com/layumi/University1652-Baseline) -> A Multi-view Multi-source Benchmark for Drone-based Geo-localization · *Full dataset available by author request only.*
 * [benchmark_ISPRS2021](https://github.com/whuwuteng/benchmark_ISPRS2021) -> A new stereo dense matching benchmark dataset for deep learning
 * [WHU-Stereo](https://github.com/Sheng029/WHU-Stereo) -> A Challenging Benchmark for Stereo Matching of High-Resolution Satellite Images
 * [GeoPile pretraining dataset](https://github.com/mmendiet/GFM) -> compiles imagery from other datasets including RSD46-WHU, MLRSNet and RESISC45 for pretraining of Foundational models
