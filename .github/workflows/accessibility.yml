@@ -29,17 +29,17 @@ jobs:
           git show "$HEAD_SHA:README.md" > "$RUNNER_TEMP/after.md"
           git show "$HEAD_SHA:ACCESSIBILITY.csv" > "$RUNNER_TEMP/current.csv"
           checker=.github/scripts/check_accessibility.py
-          previous=()
+          set --
           if git cat-file -e "$BASE_SHA:ACCESSIBILITY.csv" 2>/dev/null; then
             # Use the trusted validator even if the PR also proposes changes to it.
             git show "$BASE_SHA:$checker" > "$RUNNER_TEMP/check.py"
             git show "$BASE_SHA:ACCESSIBILITY.csv" > "$RUNNER_TEMP/previous.csv"
-            previous+=("$RUNNER_TEMP/previous.csv")
+            set -- "$RUNNER_TEMP/previous.csv"
           else
             echo "Initial catalogue import. Validate all rows before starting the report requirement."
             git show "$HEAD_SHA:$checker" > "$RUNNER_TEMP/check.py"
           fi
           python3 -I "$RUNNER_TEMP/check.py" "$RUNNER_TEMP/before.md" \
-            "$RUNNER_TEMP/after.md" "$RUNNER_TEMP/current.csv" "${previous[@]}"
+            "$RUNNER_TEMP/after.md" "$RUNNER_TEMP/current.csv" "$@"
       - name: Test proposed validator
         run: python3 -I -m unittest discover -s .github/scripts -p 'test_*.py'
