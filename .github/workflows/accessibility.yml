@@ -1,0 +1,45 @@
+name: Dataset accessibility
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+jobs:
+  accessibility:
+    name: Dataset accessibility
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate the catalogue and contributor reports
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=$(git merge-base "$BASE_SHA" "$HEAD_SHA")
+          git show "$base:README.md" > "$RUNNER_TEMP/before.md"
+          git show "$HEAD_SHA:README.md" > "$RUNNER_TEMP/after.md"
+          git show "$HEAD_SHA:ACCESSIBILITY.csv" > "$RUNNER_TEMP/current.csv"
+          checker=.github/scripts/check_accessibility.py
+          previous=()
+          if git cat-file -e "$BASE_SHA:ACCESSIBILITY.csv" 2>/dev/null; then
+            # Use the trusted validator even if the PR also proposes changes to it.
+            git show "$BASE_SHA:$checker" > "$RUNNER_TEMP/check.py"
+            git show "$BASE_SHA:ACCESSIBILITY.csv" > "$RUNNER_TEMP/previous.csv"
+            previous+=("$RUNNER_TEMP/previous.csv")
+          else
+            echo "Initial catalogue import. Validate all rows before starting the report requirement."
+            git show "$HEAD_SHA:$checker" > "$RUNNER_TEMP/check.py"
+          fi
+          python3 -I "$RUNNER_TEMP/check.py" "$RUNNER_TEMP/before.md" \
+            "$RUNNER_TEMP/after.md" "$RUNNER_TEMP/current.csv" "${previous[@]}"
+      - name: Test proposed validator
+        run: python3 -I -m unittest discover -s .github/scripts -p 'test_*.py'

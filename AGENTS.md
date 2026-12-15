@@ -24,3 +24,5 @@ If the dataset page is not GitHub, use its official download or project page as 
 If no paper or GitHub repository exists, omit that part rather than guessing. Preserve the surrounding section's bullet marker and wording style, keep the entry on one line where practical, and do not reorder or reformat unrelated entries.
 
 After editing, verify that every new link is well formed and review the diff for accidental changes.
+
+Follow [CONTRIBUTING.md](CONTRIBUTING.md) and [ACCESSIBILITY.md](ACCESSIBILITY.md) for new or changed links. Keep the primary URL and rating in sync with ACCESSIBILITY.csv. Order linked bullets 🟢, 🟡, 🔴, then unmarked within each heading. Only yellow and red have a concise 3–10 word assessment note. Keep full evidence in the CSV and leave the personal PR confirmation to the contributor.
